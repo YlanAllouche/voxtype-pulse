@@ -1,0 +1,5 @@
+name = "pulse"
+version = "1.0.0"
+description = "Live dictation waveform, recording timer and transcription results"
+layout = "custom"
+qml_entry = "Pulse.qml"

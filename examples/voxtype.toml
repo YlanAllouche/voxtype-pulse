@@ -1,0 +1,22 @@
+# Merge these settings with ~/.config/voxtype/config.toml.
+[hotkey]
+enabled = false
+
+[whisper]
+mode = "local"
+model = "small"
+language = "en"
+remote_provider = "groq"
+remote_model = "whisper-large-v3-turbo"
+
+[inference]
+device = "vulkan:0" # Use "cpu" for CPU inference.
+
+[output]
+mode = "paste"
+restore_clipboard = true
+
+[osd]
+enabled = true
+frontend = "quickshell"
+style = "pulse"
